@@ -14,6 +14,12 @@ artifacts:
   capabilities/swetrix-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/swetrix-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -119,6 +125,9 @@ artifacts:
   data-model/swetrix-data-model.yml:
     method: derived
     evidence: declared in the artifact
+  eligibility/swetrix-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/swetrix-problem-types.yml:
     method: searched
     evidence: declared in the artifact
@@ -143,6 +152,9 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -164,7 +176,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -228,6 +240,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/swetrix-lifecycle.yml:
@@ -409,6 +424,9 @@ artifacts:
   postman/swetrix-views-api.postman_collection.json:
     method: derived
     evidence: openapi/swetrix-views-api
+  privacy/swetrix-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/swetrix-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -444,6 +462,9 @@ artifacts:
     evidence: declared in the artifact
   sla/swetrix-sla.yml:
     method: searched
+    evidence: declared in the artifact
+  terms/swetrix-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/swetrix-vocabulary.yml:
     method: unknown
